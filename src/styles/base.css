@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  nav {
+    display: flex;
+    gap: 20px;
+    padding: 15px;
+    background: #282c34;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  .container {
+    padding: 20px;
+  }
+  
+  .card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+  }
+  
+  button {
+    margin-right: 10px;
+    padding: 5px 10px;
+  }
+  
+  .dark {
+    background-color: #121212;
+    color: white;
+    min-height: 100vh;
+  }
+  
+  .dark .card {
+    background-color: #1e1e1e;
+    border-color: #333;
+  }
